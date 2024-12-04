@@ -1,5 +1,3 @@
-# Features
-
 The **Principles Framework** offers a suite of powerful features designed to generate specialized AI agents tailored to your specific needs. By focusing on a singular goal and employing first principles thinking, Principles ensures that each agent addresses the most fundamental components of the problem, enhancing overall performance and adaptability.
 
 ## Core Features
