@@ -1,5 +1,3 @@
-# Installation
-
 Setting up the **Principles Framework** is straightforward. Follow the steps below to install and configure the framework on your local machine.
 
 ## Prerequisites
