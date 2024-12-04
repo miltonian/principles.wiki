@@ -1,5 +1,3 @@
-# Introduction
-
 Welcome to the **Principles Framework**! Principles is an experimental framework designed to generate specialized AI agents based on a **singular goal** or problem statement. By leveraging **first principles thinking**, Principles deconstructs complex goals into their most fundamental truths or components—the smallest, indivisible parts of the problem. This decomposition allows for the creation of a network of collaborating agents, each tailored to address a specific fundamental component, resulting in highly effective and efficient AI solutions.
 
 ## Purpose
