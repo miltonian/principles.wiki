@@ -1,6 +1,6 @@
 # Principles Framework Wiki
 
-![Principles Framework Logo](https://github.com/miltonian/principles/raw/main/logo.svg)
+<img src="https://github.com/miltonian/principles/raw/main/logo.svg" alt="Principles Framework Logo" height="200" />
 
 Welcome to the **Principles Framework** Wiki! This repository is dedicated to providing comprehensive information, guides, and resources to help you understand, install, and utilize the Principles Framework effectively.
 
