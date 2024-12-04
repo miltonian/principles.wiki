@@ -1,5 +1,3 @@
-# How It Works
-
 The **Principles Framework** employs a systematic approach to generate specialized AI agents based on a singular goal, leveraging first principles thinking to ensure each agent addresses the most fundamental components of the problem. Here's a step-by-step breakdown of how Principles operates:
 
 ## 1. Input a Singular Goal
